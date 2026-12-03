@@ -3,7 +3,7 @@
 Deep-learning project that classifies an aerial image as a **bird** or a **drone**, with a Streamlit web app for live predictions.
 
 **Live app:** https://aerial-bird-vs-drone-equm6weqke2yl3fg5h33xb.streamlit.app
-**Video walkthrough:** [video link]
+**Video walkthrough:** [https://drive.google.com/file/d/1ZszBSpi7MmtcAozj2ptsEwkdeouQK6Th/view?usp=drive_link]
 **Author:** [Vullenga Manik]
 
 ## Why this matters
